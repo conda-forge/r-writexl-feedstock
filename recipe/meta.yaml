@@ -3,7 +3,7 @@
 
 package:
   name: r-writexl
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7226fe9238e84cc52f0473fb1d55ddd9f38cc03b2228474e331a1a5ea2a51908
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
